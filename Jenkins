@@ -1,9 +1,10 @@
 pipeline {
     agent any
 
+
     environment {
-    
-PATH+DOCKER = 'C:\\Users\\Puttaraja\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    PATH = "C:\\Users\\Puttaraja\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
+
         DOCKER_IMAGE = 'tomcat-web-app9'
         IMAGE_TAG = 'latest'
         CONTAINER_NAME = 'my-python-container'
